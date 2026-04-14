@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  base: '/Calculator/',
+  base: '/Calculator1/',
   build: {
     outDir: 'dist'
   }
