@@ -1,4 +1,6 @@
-# React + Vite
+# Modern Calculator (React + Vite)
+Built with glassmorphism UI, keyboard support, and automated GitHub Pages deployment.
+
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
